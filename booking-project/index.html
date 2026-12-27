@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>حجز مواعيد مناقشة المشاريع</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app">
+  <header>
+    <h1>موعد مناقشتك</h1>
+    <p>أربع خطوات لحجز مناقشة مشروعك النهائي</p>
+    <nav id="steps" aria-label="مراحل الحجز"></nav>
+  </header>
+  <main>
+    <p id="message" role="status" hidden></p>
+    <section class="panel">
+      <h2 id="title"></h2>
+      <p id="path"></p>
+      <div class="layout">
+        <div id="content"></div>
+        <form id="form" novalidate hidden>
+          <h3>بيانات الطالب</h3>
+          <p id="chosen"></p>
+          <label>الاسم الكامل
+            <input name="fullName" required minlength="3" maxlength="100" pattern="[A-Za-z\u0621-\u0652 ]+">
+            <small></small></label>
+          <label>الرقم الجامعي
+            <input name="studentId" required inputmode="numeric" maxlength="8" pattern="[0-9]{8}">
+            <small></small></label>
+          <label>البريد الإلكتروني
+            <input name="email" type="email" required maxlength="100" dir="ltr">
+            <small></small></label>
+          <label>عنوان المشروع
+            <input name="project" required minlength="5" maxlength="100">
+            <small></small></label>
+          <button class="primary">تأكيد الحجز</button>
+        </form>
+      </div>
+      <button id="back" type="button">رجوع للمرحلة السابقة</button>
+    </section>
+    <footer>البيانات محفوظة في هذا المتصفح فقط</footer>
+  </main>
+</div>
+  <script src="script.js"></script>
+</body>
+</html>
